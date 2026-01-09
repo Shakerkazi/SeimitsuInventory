@@ -1,0 +1,7 @@
+{
+  "name": "Seimitsu Smart Inventory",
+  "description": "A high-performance inventory management system for warehouse operators featuring SKU-based search, quantity adjustments, Excel import/export, and real-time activity tracking.",
+  "requestFramePermissions": [
+    "camera"
+  ]
+}
